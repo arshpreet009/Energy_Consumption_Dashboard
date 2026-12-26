@@ -99,3 +99,9 @@ Interactive Tableau filters and slicers allowing users to dynamically analyze da
 ### 4. Interactive Tableau Analytics
 
 The dashboard enables users to drill down into consumption patterns, compare sectors and regions, identify demand spikes, and evaluate energy costs through interactive filters and visualizations.
+
+## Project Maintainer
+
+Maintained by Arshpreet
+
+GitHub: https://github.com/arshpreet009
